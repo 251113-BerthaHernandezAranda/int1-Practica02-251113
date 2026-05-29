@@ -61,7 +61,7 @@ En caso de que necesitemos alinear el párrafo a **izquierda**, **derecha**, **c
  ### 4. Enfatizado de Texto
 -Texto en Negritas: Para realizar texto importante que no sea un título porque esto inicialmente esta en negrita, deberemos encerrar el texto deseado entre dobles asteriscos (**).
 
-Ejemplo: Este texto esta en **Negrita*.
+Ejemplo: Este texto esta en **Negrita**.
 
 -Texto en cursiva (Itálico): Para hacer referencia a texto utilizando formato inclinado o itálico bastará con encerrar el texto deseado entre dos asteriscos simples (*).
 Ejemplo: Este *texto* estará *inclinado*.
