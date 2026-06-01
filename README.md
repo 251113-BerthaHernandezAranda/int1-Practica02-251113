@@ -1,6 +1,6 @@
 "# int1-Practica02-251113"
 ---
-En esta práctica aprenderemos a utilizas las herramientas Git y GitHub para el control de versiones de proyectos de desarrollo de software, aplicando principios de buenas prácticas en Documentación, Desarrollo Colaborativo y Respaldo en la Nube del Proyecto Integrador.
+En esta práctica aprenderemos a utilizar las herramientas Git y GitHub para el control de versiones de proyectos de desarrollo de software, aplicando principios de buenas prácticas en Documentación, Desarrollo Colaborativo y Respaldo en la Nube del Proyecto Integrador.
 
 
 Elaborado por: **Bertha Hernández Aranda**
@@ -14,7 +14,7 @@ Periodo: *Mayo - Agosto 2026*
 ---
 ;
 
-Markdown es el estándar utilizado ppor Git y GitHub, para estilizar (maquetar) la documentación de proyectos, lo que permite a usuarios y colaboradores del proyecto entender el contexto y operación del mismo.
+Markdown es el estándar utilizado por Git y GitHub, para estilizar (maquetar) la documentación de proyectos, lo que permite a usuarios y colaboradores del proyecto entender el contexto y operación del mismo.
 
 ### 1. Encabezados o Titulos (HEADERS)
 Para poder realizar una buena documentación del proyecto debemos distribuir correctamente los contenidos, para poder delimitar o hacer énfasis (enfatizar), es decir, resaltar las secciones más importantes, podremos utilizar lo siguiente:
@@ -188,3 +188,52 @@ Ejemplo:
 
 - Ligas internas
 [Acerca del Autor](./aboutme.md "Cónoceme más!")
+
+### 9. Imágenes
+
+El estándar de markdown nos permite incrustar imágenes dentro de nuestra documentación lo que nos permitirá poner logotipos, capturas de pantalla o cualquier archivo gráfico importante.
+
+La estructura varía un poco de las referencias de hipervínculos, siendo:
+```
+[Texto que el usuario leerá](url a donde se encuentra la imagen)
+```
+
+Ejemplo:
+![Dojocat](./imagenes/homerus.png)
+
+Es importante comprender que la resolución de la imagen será la original del archivo.
+
+**Tip PRO:**
+Si el tamaño de la imagen no se ajusta a lo que deseas para tu documento, lo más recomendable es ajustar el tamaño del archivo original con algún software procesador de imágenes cómo: Paint, Ilustrator, Ink o Photoshop, pero si quiere modificarlo desde el código, el estándar no tiene parámetros deifnidos por lo que necesitaremos hechar líneas de código HTML.
+
+Cambiando la estructura de maquetado por la etiqueta ``` <img> ```
+
+Ejemplo:
+<img src = "./imagenes/homerus.png" width="100" heigth="50">
+
+### 10. Nota al pie
+
+### [Footnotes] (https://github.com/markdown-it-footnote)
+
+si nuestra documentación requiere ubicar notas de importancia o relevancia posterios podemos usar notas al pie de manera dinámica.
+
+Nota al pie 1 [^first].
+Nota al pie 1 [^second].
+
+Referencias al pie dentro de un párrafo ^[Nota interna] extenso dentro de nuestra documentación.
+
+Segunda referencia a la nota 2 [^second].
+
+[^first]: Nota al pie **puede ser formateada**
+
+	y tener múltiples líneas de párrafo
+[^second]: Texto de la segunda nota al pie.
+
+
+### 11. Abreviaciones
+
+Actividad
+
+### 12. Contenedores Personalizados
+
+Actividad
