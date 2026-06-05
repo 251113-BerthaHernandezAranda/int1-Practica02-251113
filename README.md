@@ -230,10 +230,28 @@ Segunda referencia a la nota 2 [^second].
 [^second]: Texto de la segunda nota al pie.
 
 
-### 11. Abreviaciones
+### 11. Abreviaciones (https://github.com/markdown-it/markdown-it-abbr)
 
-Actividad
+<p>Este es <abbr title="Hyper Text Markup Language"> un ejemplo de </abbr> abreviatura HTML. <p>
 
-### 12. Contenedores Personalizados
+<p>Convierte &quot;<abbr title="Hyper Text Markup Language">"HTML"</abbr>&quot;, pero conserva intactas las entradas parciales como &quot;"xxxHTMLyyy",&quot; etc.</p>
 
-Actividad
+*[HTML]: Hyper Text Markup Language
+
+### 12. Contenedores Personalizados (https://github.com/markdown-it/markdown-it-container)
+
+<div class="warning">
+<p><em>Aquí hay dragones</em></p>
+</div>
+<hr class="footnotes-sep">
+<section class="footnotes">
+<ol class="footnotes-list">
+<li id="fn1" class="footnote-item"><p>Nota <strong>puede tener marcado</strong></p>
+<p>y múltiples párrafos. <a href="#fnref1" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn2" class="footnote-item"><p>Nota. <a href="#fnref2" class="footnote-backref">↩︎</a> <a href="#fnref2:1" class="footnote-backref">↩︎</a></p>
+</li>
+<li id="fn3" class="footnote-item"><p>Texto de la nota al pie en línea <a href="#fnref3" class="footnote-backref">↩︎</a></p>
+</li>
+</ol>
+</section>
